@@ -1,0 +1,7 @@
+node_modules/
+studio/public/
+work/tmp/
+work/props/
+work/bundle/
+out/
+__pycache__/

@@ -1,0 +1,72 @@
+{
+ "slug": "gita-1-5",
+ "ref": "1.5",
+ "shlok": [
+  {
+   "show": "धृष्टकेतुश्चेकितानः",
+   "say": "धृष्टकेतुश् चेकितानः",
+   "tr": "dhṛṣṭaketuś cekitānaḥ"
+  },
+  {
+   "show": "काशिराजश्च वीर्यवान् ।",
+   "say": "काशिराजश्चा वीर्यवान्",
+   "tr": "kāśirājaś ca vīryavān"
+  },
+  {
+   "show": "पुरुजित्कुन्तिभोजश्च",
+   "say": "पुरुजित् कुन्तिभोजश्चा",
+   "tr": "purujit kuntibhojaś ca"
+  },
+  {
+   "show": "शैब्यश्च नरपुङ्गवः ॥",
+   "say": "शैब्यश्चा नरपुंगवः",
+   "tr": "śaibyaś ca nara-puṅgavaḥ"
+  }
+ ],
+ "en": {
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "-2%",
+  "lines": [
+   [
+    "hook",
+    "Nobody wins a great battle alone.",
+    "allies"
+   ],
+   [
+    "field",
+    "Duryodhana keeps going, naming the kings who stand with the Pandavas.",
+    "flags"
+   ],
+   [
+    "shlok",
+    "",
+    "row"
+   ],
+   [
+    "mean",
+    "Dhrishtaketu, Chekitana, the brave king of Kashi. Purujit, Kuntibhoja, and Shaibya, a bull among men.",
+    "heroes",
+    [
+     "Dhrishtaketu",
+     "Chekitana",
+     "Kashi",
+     "Purujit",
+     "Kuntibhoja",
+     "Shaibya"
+    ]
+   ],
+   [
+    "lesson",
+    "The Pandavas had lost their kingdom. Yet these kings still came to stand beside them.",
+    "arrive"
+   ],
+   [
+    "end",
+    "So ask yourself today. Who stands beside you? And who do you stand beside?",
+    "diya"
+   ]
+  ]
+ },
+ "caption": "Nobody wins a great battle alone | Bhagavad Gita 1.5\n\nThe Pandavas had lost their kingdom, yet these kings stood beside them.\nWho stands beside you?\n\n#BhagavadGita #Pandavas #Mahabharata #Shorts",
+ "cover": 1.5
+}

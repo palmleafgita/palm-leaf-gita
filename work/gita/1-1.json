@@ -1,0 +1,69 @@
+{
+ "slug": "gita-1-1",
+ "ref": "1.1",
+ "shlok": [
+  {
+   "show": "धृतराष्ट्र उवाच ।",
+   "say": "धृतराष्ट्र उवाचा",
+   "tr": "dhṛtarāṣṭra uvāca"
+  },
+  {
+   "show": "धर्मक्षेत्रे कुरुक्षेत्रे",
+   "say": "धर्मक्षेत्रे कुरुक्षेत्रे",
+   "tr": "dharma-kṣetre kuru-kṣetre"
+  },
+  {
+   "show": "समवेता युयुत्सवः ।",
+   "say": "समवेता युयुत्सवः",
+   "tr": "samavetā yuyutsavaḥ"
+  },
+  {
+   "show": "मामकाः पाण्डवाश्चैव",
+   "say": "मामकाः पाण्डवाश्चैवा",
+   "tr": "māmakāḥ pāṇḍavāś caiva"
+  },
+  {
+   "show": "किमकुर्वत सञ्जय ॥",
+   "say": "किम् अकुर्वता संजया",
+   "tr": "kim akurvata sañjaya"
+  }
+ ],
+ "en": {
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "-2%",
+  "lines": [
+   [
+    "hook",
+    "The Gita does not begin with Krishna. It begins with a blind king's question.",
+    "king"
+   ],
+   [
+    "field",
+    "Two armies of one family stand at Kurukshetra. King Dhritarashtra cannot see them, so he asks Sanjaya.",
+    "armies"
+   ],
+   [
+    "shlok",
+    "",
+    "kingAsk"
+   ],
+   [
+    "mean",
+    "On this field of dharma, my sons and the sons of Pandu have gathered to fight. What did they do?",
+    "vision"
+   ],
+   [
+    "lesson",
+    "Listen to his words. My sons, and Pandu's sons. One family, already divided.",
+    "split"
+   ],
+   [
+    "end",
+    "Today, notice where you say mine and theirs. That is where conflict begins.",
+    "diya"
+   ]
+  ]
+ },
+ "caption": "The Gita begins with a blind king's question | Bhagavad Gita 1.1\n\nKing Dhritarashtra asks Sanjaya what his sons and Pandu's sons did at Kurukshetra. One family, already divided into \"mine\" and \"theirs\".\nWhere do you say mine and theirs?\n\n#BhagavadGita #Gita #Mahabharata #Shorts",
+ "cover": 6.2
+}

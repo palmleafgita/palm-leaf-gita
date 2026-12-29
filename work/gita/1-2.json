@@ -1,0 +1,69 @@
+{
+ "slug": "gita-1-2",
+ "ref": "1.2",
+ "shlok": [
+  {
+   "show": "सञ्जय उवाच ।",
+   "say": "संजया उवाचा",
+   "tr": "sañjaya uvāca"
+  },
+  {
+   "show": "दृष्ट्वा तु पाण्डवानीकं",
+   "say": "दृष्ट्वा तु पाण्डवानीकम्",
+   "tr": "dṛṣṭvā tu pāṇḍavānīkaṁ"
+  },
+  {
+   "show": "व्यूढं दुर्योधनस्तदा ।",
+   "say": "व्यूढम् दुर्योधनस्तदा",
+   "tr": "vyūḍhaṁ duryodhanas tadā"
+  },
+  {
+   "show": "आचार्यमुपसङ्गम्य",
+   "say": "आचार्यम् उपसंगम्या",
+   "tr": "ācāryam upasaṅgamya"
+  },
+  {
+   "show": "राजा वचनमब्रवीत् ॥",
+   "say": "राजा वचनम् अब्रवीत्",
+   "tr": "rājā vacanam abravīt"
+  }
+ ],
+ "en": {
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "-2%",
+  "lines": [
+   [
+    "hook",
+    "What does a powerful man do when he feels threatened?",
+    "spears"
+   ],
+   [
+    "field",
+    "Sanjaya, blessed with distant sight, begins to describe the battlefield to the blind king.",
+    "vision"
+   ],
+   [
+    "shlok",
+    "",
+    "duryoDrona"
+   ],
+   [
+    "mean",
+    "Seeing the Pandava army in formation, King Duryodhana went to his teacher, Drona, and spoke.",
+    "vyuha"
+   ],
+   [
+    "lesson",
+    "He had eleven divisions. The Pandavas had only seven. Still, he was uneasy.",
+    "count"
+   ],
+   [
+    "end",
+    "When pressure rises, ask yourself. Am I seeking guidance, or only comfort?",
+    "diya"
+   ]
+  ]
+ },
+ "caption": "What does a powerful man do when he feels threatened? | Bhagavad Gita 1.2\n\nDuryodhana had eleven divisions against seven, and he still went to his teacher Drona. Was it for guidance, or only comfort?\n\n#BhagavadGita #Duryodhana #Mahabharata #Shorts",
+ "cover": 1.5
+}

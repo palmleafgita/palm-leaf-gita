@@ -1,0 +1,69 @@
+{
+ "slug": "gita-1-4",
+ "ref": "1.4",
+ "shlok": [
+  {
+   "show": "अत्र शूरा महेष्वासा",
+   "say": "अत्रा शूरा महेष्वासा",
+   "tr": "atra śūrā maheṣv-āsā"
+  },
+  {
+   "show": "भीमार्जुनसमा युधि ।",
+   "say": "भीमार्जुना समा युधि",
+   "tr": "bhīmārjuna-samā yudhi"
+  },
+  {
+   "show": "युयुधानो विराटश्च",
+   "say": "युयुधानो विराटश्चा",
+   "tr": "yuyudhāno virāṭaś ca"
+  },
+  {
+   "show": "द्रुपदश्च महारथः ॥",
+   "say": "द्रुपदश्चा महारथः",
+   "tr": "drupadaś ca mahā-rathaḥ"
+  }
+ ],
+ "en": {
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "-2%",
+  "lines": [
+   [
+    "hook",
+    "Have you ever counted all the people who are better than you?",
+    "desk"
+   ],
+   [
+    "field",
+    "Just before the war, Duryodhana does exactly that. He starts naming the enemy's heroes.",
+    "tally"
+   ],
+   [
+    "shlok",
+    "",
+    "archers"
+   ],
+   [
+    "mean",
+    "Here are great archers, equal in battle to Bhima and Arjuna. Yuyudhana, Virata, and the mighty Drupada.",
+    "heroes",
+    [
+     "Yuyudhana",
+     "Virata",
+     "Drupada"
+    ]
+   ],
+   [
+    "lesson",
+    "The more he counts, the bigger they grow in his mind.",
+    "loom"
+   ],
+   [
+    "end",
+    "Respect the strength of others. But do not let it become your fear.",
+    "diya"
+   ]
+  ]
+ },
+ "caption": "Stop counting people who are better than you | Bhagavad Gita 1.4\n\nBefore the war, Duryodhana names the enemy's heroes one by one. Respect strength, but do not let it become your fear.\n\n#BhagavadGita #Motivation #Mahabharata #Shorts",
+ "cover": 1.5
+}

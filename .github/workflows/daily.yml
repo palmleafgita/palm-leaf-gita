@@ -1,0 +1,60 @@
+name: Daily five
+on:
+  schedule:
+    - cron: "45 3 * * *"   # 9:15 am India: make the videos, then wait for 11:00
+    - cron: "15 7 * * *"   # 12:45 pm India: second try, does nothing if today's five are up
+  workflow_dispatch:
+    inputs:
+      count: {description: "How many to post now (1-5)", default: "1"}
+      dry_run: {description: "Make the videos but do not post", type: boolean, default: true}
+permissions: {contents: write}
+concurrency: {group: daily, cancel-in-progress: false}
+jobs:
+  gita:
+    if: ${{ github.event_name != 'schedule' || vars.LIVE == 'true' }}   # the daily timer stays off until the variable LIVE is true
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Tools and free fonts
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-noto-core libnss3 libatk-bridge2.0-0 libgbm1 libxkbcommon0 libasound2t64
+          mkdir -p ~/.fonts && cd ~/.fonts
+          for f in 'Gelasio%5Bwght%5D.ttf' 'Gelasio-Italic%5Bwght%5D.ttf'; do curl -fsSLO "https://raw.githubusercontent.com/google/fonts/main/ofl/gelasio/$f"; done
+          fc-cache -f && fc-list | grep -i gelasio && fc-list | grep -i "NotoSansDevanagari" | head -1
+      - run: pip install -q -r requirements.txt && cd studio && npm install --no-audit --no-fund && npx remotion browser ensure
+      - run: python queue_gita.py
+      - name: Make the videos
+        env: {COUNT: "${{ inputs.count }}"}
+        run: python build.py $COUNT
+      - name: Keep a copy for viewing
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: videos, path: "out/gita-*.mp4", retention-days: 7, if-no-files-found: ignore}
+      - name: Put the videos where Instagram can fetch them
+        if: ${{ !inputs.dry_run }}
+        run: |
+          ls out/gita-*.mp4 >/dev/null 2>&1 || { echo "nothing to post"; exit 0; }
+          mkdir /tmp/m && cp out/gita-*.mp4 /tmp/m && cd /tmp/m && git init -qb media && git add . 
+          git -c user.name=gita-bot -c user.email=gita-bot@users.noreply.github.com commit -qm "today's videos"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" media
+          echo "MEDIA_BASE=https://raw.githubusercontent.com/${{ github.repository }}/$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Wait for 11:00 am India
+        if: ${{ github.event_name == 'schedule' }}
+        run: s=$(( $(TZ=Asia/Kolkata date -d "11:00" +%s) - $(date +%s) )); [ $s -gt 0 ] && sleep $s || true
+      - name: Post to Instagram
+        if: ${{ !inputs.dry_run }}
+        env: {IG_TOKEN: "${{ secrets.IG_TOKEN }}", COUNT: "${{ inputs.count }}"}
+        run: |
+          git config user.name gita-bot; git config user.email gita-bot@users.noreply.github.com
+          python publish.py $COUNT
+      - name: Save the renewed login
+        if: ${{ always() && !inputs.dry_run }}
+        run: git add state; git diff --cached --quiet || { git commit -qm "Renew login"; git pull -q --rebase; git push -q; }
+      - name: Fail loudly if scripts are running out
+        if: ${{ github.event_name == 'schedule' }}
+        run: python -c "import queue_gita as q,sys; n=len(q.pending()); print(n,'scripts left'); sys.exit(q.left_today()>0 and 'today is incomplete')"
