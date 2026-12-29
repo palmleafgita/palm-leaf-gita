@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       count: {description: "How many to post now (1-5)", default: "1"}
+      verse: {description: "Test only: remake this verse, e.g. 1-5", default: ""}
       dry_run: {description: "Make the videos but do not post", type: boolean, default: true}
 permissions: {contents: write}
 concurrency: {group: daily, cancel-in-progress: false}
@@ -29,7 +30,7 @@ jobs:
       - run: pip install -q -r requirements.txt && cd studio && npm install --no-audit --no-fund && npx remotion browser ensure
       - run: python queue_gita.py
       - name: Make the videos
-        env: {COUNT: "${{ inputs.count }}"}
+        env: {COUNT: "${{ inputs.count }}", VERSE: "${{ inputs.dry_run && inputs.verse || '' }}"}
         run: python build.py $COUNT
       - name: Keep a copy for viewing
         if: always()
