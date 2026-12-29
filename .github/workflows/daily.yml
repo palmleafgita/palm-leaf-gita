@@ -36,6 +36,14 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with: {name: videos, path: "out/gita-*.mp4", retention-days: 7, if-no-files-found: ignore}
+      - name: Save a sheet of frames from a test
+        if: ${{ inputs.dry_run }}
+        run: |
+          mkdir /tmp/p
+          for f in out/gita-*.mp4; do ffmpeg -y -v error -i "$f" -vf "select='not(mod(n-45,250))*gte(n,45)',scale=360:-1,tile=5x1" -fps_mode vfr -frames:v 1 "/tmp/p/$(basename "$f" .mp4).png"; done
+          cd /tmp/p && git init -qb preview && git add .
+          git -c user.name=gita-bot -c user.email=gita-bot@users.noreply.github.com commit -qm "test frames"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" preview
       - name: Put the videos where Instagram can fetch them
         if: ${{ !inputs.dry_run }}
         run: |
